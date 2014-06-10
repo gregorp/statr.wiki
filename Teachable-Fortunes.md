@@ -17,4 +17,18 @@ If you give people a linear model function you give them something dangerous.
 —John Fox
 useR! 2004, Vienna (May 2004)
 
-through 67
+`fortune(77)`
+ Firstly, don’t call your matrix ‘matrix’. Would you call your dog ‘dog’? Anyway, it might clash with
+the function ‘matrix’.
+—Barry Rowlingson
+R-help (October 2004)
+
+`fortune(105)`
+A sufficiently trained statistician can read the vagaries of a Q-Q plot like a shaman can read a
+chicken’s entrails, with a similar recourse to scientific principles. Interpreting Q-Q plots is more a
+visceral than an intellectual exercise. The uninitiated are often mystified by the process. Experi-
+ence is the key here.
+—Department of Mathematics and Statistics, Murdoch University
+StatsNotes
+
+through 134
