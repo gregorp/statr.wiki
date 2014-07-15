@@ -31,4 +31,43 @@ ence is the key here.
 —Department of Mathematics and Statistics, Murdoch University
 StatsNotes
 
-through 134
+`fortune(158)`
+My solution when I run into mysteries like this is to put ‘browser()’ in the function just before
+or after the line of interest. The magnitude and direction of my stupidity usually become clear
+quickly.
+—Patrick Burns
+R-help (February 2006)
+
+`fortune(165)`
+Yourexamplesmightactuallybereadableifyouusedyourspacebar.
+—Brian D. Ripley (answering a question containing code without any spaces)
+R-help (May 2006)
+
+`fortune(168)`
+When talking about user friendliness of computer software I like the analogy of cars vs. busses:
+[. . . ]
+Using this analogy programs like SPSS are busses, easy to use for the standard things, but very
+frustrating if you want to do something that is not already preprogrammed.
+R is a 4-wheel drive SUV (though environmentally friendly) with a bike on the back, a kayak on top,
+good walking and running shoes in the passenger seat, and mountain climbing and spelunking
+gear in the back. R can take you anywhere you want to go if you take time to learn how to use
+the equipment, but that is going to take longer than learning where the bus stops are in SPSS.
+—Greg Snow
+R-help (May 2006)
+
+
+`fortune(170)`
+Statistical computing is not easy, so how could R be? Who has ever claimed it is? Any package
+that makes statistical computing appear to be easy is probably giving you wrong answers half the
+time, or is extremely limited in scope.
+—Duncan Murdoch (in a discussion about the usability of R)
+R-help (May 2006)
+
+`fortune(173)`
+Warning: Although abusing R was not proved to be addictive, it should be noted that it often
+leads to harder stuff.
+—Ivan Mizera (self-confessed abuseR)
+useR! 2006, Vienna (June 2006)
+
+through 200
+
