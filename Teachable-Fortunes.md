@@ -79,8 +79,25 @@ data you'll see every way you can imagine data being messy (and many that you ca
    -- Hadley Wickham (answering 'in what way messy data sets are messy')
       R-help (January 2008)
 
+`fortune(241)`
+If I were to be treated by a cure created by stepwise regression, I would prefer voodoo.
+   -- Dieter Menne (in a thread about regressions with many variables)
+      R-help (October 2009)
 
-through 240
+`fortune(251)`
+Finally, a word of wisdom from a long-ago engineering colleague: "Whenever I see an outlier, I'm never sure whether to
+throw it away or patent it."
+   -- Berton Gunter (on outlier identification)
+      R-help (December 2009)
+
+`fortune(267)`
+On average, any data manipulation that can be described in a sentence or two of English can be programmed in one line
+in R. If you find yourself writing a long 'for' loop to do something that sounds simple, take a step back and research
+if an existing combination of functions can easily handle your request.
+   -- Erik Iverson
+      R-help (June 2010)
+
+through 270
 
 `fortune(350)`
 You need to get the hang of reading the online help. The information required is actually there in ?dotchart --- it's just tersely and obscurely expressed. A certain degree of optimism is required. You need to ***believe*** that the information is there; then ask yourself "What could they possibly mean by what they have written that would tell me what I need to know?".
