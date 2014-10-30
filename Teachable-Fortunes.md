@@ -69,7 +69,18 @@ leads to harder stuff.
 —Ivan Mizera (self-confessed abuseR)
 useR! 2006, Vienna (June 2006)
 
-through 200
+`fortune(206)`
+Happy families are all alike; every unhappy family is unhappy in its own way.
+Leo Tolstoy
+
+and every messy data is messy in its own way - it's easy to define the characteristics of a clean dataset (rows are
+observations, columns are variables, columns contain values of consistent types). If you start to look at real life
+data you'll see every way you can imagine data being messy (and many that you can't)!
+   -- Hadley Wickham (answering 'in what way messy data sets are messy')
+      R-help (January 2008)
+
+
+through 240
 
 `fortune(350)`
 You need to get the hang of reading the online help. The information required is actually there in ?dotchart --- it's just tersely and obscurely expressed. A certain degree of optimism is required. You need to ***believe*** that the information is there; then ask yourself "What could they possibly mean by what they have written that would tell me what I need to know?".
