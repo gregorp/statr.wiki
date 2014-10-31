@@ -97,7 +97,13 @@ if an existing combination of functions can easily handle your request.
    -- Erik Iverson
       R-help (June 2010)
 
-through 270
+`fortune(312)` The problem here is that the $ notation is a magical shortcut and like any other magic if used incorrectly is likely
+to do the programmatic equivalent of turning yourself into a toad.
+   -- Greg Snow (in response to a user that wanted to access a column whose name is stored in y via x$y rather than
+      x[[y]])
+      R-help (February 2012)
+
+through 320
 
 `fortune(350)`
 You need to get the hang of reading the online help. The information required is actually there in ?dotchart --- it's just tersely and obscurely expressed. A certain degree of optimism is required. You need to ***believe*** that the information is there; then ask yourself "What could they possibly mean by what they have written that would tell me what I need to know?".
