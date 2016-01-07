@@ -55,80 +55,106 @@ When just one parameter is queried, the value of that parameter is returned as (
 Note the inconsistency: setting one parameter returns a list, but querying one parameter returns a vector.
 
 ### Graphical Parameters
-`adj`
+- `adj`
 The value of adj determines the way in which text strings are justified in text, mtext and title. A value of   produces left-justified text, 0.5 (the default) centered text and 1 right-justified text. (Any value in [0, 1] is allowed, and on most devices values outside that interval will also work.)
 Note that the adj argument of text also allows adj = c(x, y) for different adjustment in x- and y- directions. Note that whereas for text it refers to positioning of text about a point, for mtext and title it controls placement within the plot or device region.
 
-ann
+- `ann`
 If set to FALSE, high-level plotting functions calling plot.default do not annotate the plots they produce with axis titles and overall titles. The default is to do annotation.
 ask
 logical. If TRUE (and the R session is interactive) the user is asked for input, before a new figure is drawn. As this applies to the device, it also affects output by packages grid and lattice. It can be set even on non-screen devices but may have no effect there.
 This not really a graphics parameter, and its use is deprecated in favour of devAskNewPage.
 
-bg
+- `bg`
 The color to be used for the background of the device region. When called from par() it also sets new = FALSE. See section ‘Color Specification’ for suitable values. For many devices the initial value is set from the bg argument of the device, and for the rest it is normally "white".
 Note that some graphics functions such as plot.default and points have an argument of this name with a different meaning.
 
-bty
+- `bty`
 A character string which determined the type of box which is drawn about plots. If bty is one of "o" (the default), "l", "7", "c", "u", or "]" the resulting box resembles the corresponding upper case letter. A value of "n" suppresses the box.
-cex
+
+- `cex`
 A numerical value giving the amount by which plotting text and symbols should be magnified relative to the default. This starts as 1 when a device is opened, and is reset when the layout is changed, e.g. by setting mfrow.
 Note that some graphics functions such as plot.default have an argument of this name which multiplies this graphical parameter, and some functions such as points and text accept a vector of values which are recycled.
 
-cex.axis
+- `cex.axis`
 The magnification to be used for axis annotation relative to the current setting of cex.
-cex.lab
+
+- `cex.lab`
 The magnification to be used for x and y labels relative to the current setting of cex.
-cex.main
+
+- `cex.main`
 The magnification to be used for main titles relative to the current setting of cex.
-cex.sub
+
+- `cex.sub`
 The magnification to be used for sub-titles relative to the current setting of cex.
-cin
+
+- `cin`
 R.O.; character size (width, height) in inches. These are the same measurements as cra, expressed in different units.
-col
+
+- `col`
 A specification for the default plotting color. See section ‘Color Specification’.
 Some functions such as lines and text accept a vector of values which are recycled and may be interpreted slightly differently.
 
-col.axis
+- `col.axis`
 The color to be used for axis annotation. Defaults to "black".
-col.lab
+
+- `col.lab`
 The color to be used for x and y labels. Defaults to "black".
-col.main
+
+- `col.main`
 The color to be used for plot main titles. Defaults to "black".
-col.sub
+
+- `col.sub`
 The color to be used for plot sub-titles. Defaults to "black".
-cra
+
+- `cra`
 R.O.; size of default character (width, height) in ‘rasters’ (pixels). Some devices have no concept of pixels and so assume an arbitrary pixel size, usually 1/72 inch. These are the same measurements as cin, expressed in different units.
-crt
+
+- `crt`
 A numerical value specifying (in degrees) how single characters should be rotated. It is unwise to expect values other than multiples of 90 to work. Compare with srt which does string rotation.
-csi
+
+- `csi`
 R.O.; height of (default-sized) characters in inches. The same as par("cin")[2].
-cxy
+
+- cxy
 R.O.; size of default character (width, height) in user coordinate units. par("cxy") is par("cin")/par("pin") scaled to user coordinates. Note that c(strwidth(ch), strheight(ch)) for a given string ch is usually much more precise.
-din
+
+- din
 R.O.; the device dimensions, (width, height), in inches. See also dev.size, which is updated immediately when an on-screen device windows is re-sized.
-err
+
+- err
 (Unimplemented; R is silent when points outside the plot region are not plotted.) The degree of error reporting desired.
+
 family
 The name of a font family for drawing text. The maximum allowed length is 200 bytes. This name gets mapped by each graphics device to a device-specific font description. The default value is "" which means that the default device fonts will be used (and what those are should be listed on the help page for the device). Standard values are "serif", "sans" and "mono", and the Hershey font families are also available. (Different devices may define others, and some devices will ignore this setting completely.) This can be specified inline for text.
+
 fg
 The color to be used for the foreground of plots. This is the default color used for things like axes and boxes around plots. When called from par() this also sets parameter col to the same value. See section ‘Color Specification’. A few devices have an argument to set the initial value, which is otherwise "black".
+
 fig
 A numerical vector of the form c(x1, x2, y1,         y2) which gives the (NDC) coordinates of the figure region in the display region of the device. If you set this, unlike S, you start a new plot, so to add to an existing plot use new = TRUE as well.
+
 fin
 The figure region dimensions, (width, height), in inches. If you set this, unlike S, you start a new plot.
+
 font
 An integer which specifies which font to use for text. If possible, device drivers arrange so that 1 corresponds to plain text (the default), 2 to bold face, 3 to italic and 4 to bold italic. Also, font 5 is expected to be the symbol font, in Adobe symbol encoding. On some devices font families can be selected by family to choose different sets of 5 fonts.
+
 font.axis
 The font to be used for axis annotation.
+
 font.lab
 The font to be used for x and y labels.
+
 font.main
 The font to be used for plot main titles.
+
 font.sub
 The font to be used for plot sub-titles.
+
 lab
 A numerical vector of the form c(x, y, len) which modifies the default way that axes are annotated. The values of x and y give the (approximate) number of tickmarks on the x and y axes and len specifies the label length. The default is c(5, 5, 7). Note that this only affects the way the parameters xaxp and yaxp are set when the user coordinate system is set up, and is not consulted when axes are drawn. len is unimplemented in R.
+
 las
 numeric in {0,1,2,3}; the style of axis labels.
 0:
@@ -173,8 +199,10 @@ Functions such as lines and segments accept a vector of values which are recycle
 
 mai
 A numerical vector of the form c(bottom,         left, top, right) which gives the margin size specified in inches.
+
 mar
 A numerical vector of the form c(bottom,         left, top, right) which gives the number of lines of margin to be specified on the four sides of the plot. The default is c(5, 4, 4, 2) + 0.1.
+
 mex
 mex is a character size expansion factor which is used to describe coordinates in the margins of plots. Note that this does not change the font size, rather specifies the size of font (as a multiple of csi) used to convert between mar and mai, and between oma and omi.
 This starts as 1 when the device is opened, and is reset when the layout is changed (alongside resetting cex).
@@ -195,42 +223,58 @@ For compatibility with S, the form c(i, j, nr, nc) is also accepted, when nr and
 
 mgp
 The margin line (in mex units) for the axis title, axis labels and axis line. Note that mgp[1] affects title whereas mgp[2:3] affect axis. The default is c(3, 1, 0).
+
 mkh
 The height in inches of symbols to be drawn when the value of pch is an integer. Completely ignored in R.
+
 new
-logical, defaulting to FALSE. If set to TRUE, the next high-level plotting command (actually plot.new) should not clean the frame before drawing as if it were on a new device. It is an error (ignored with a warning) to try to use new = TRUE on a device that does not currently contain a high-level plot.
+logical, defaulting to FALSE. If set to TRUE, the next high-level plotting command (actually plot.new) should not clean 
+the frame before drawing as if it were on a new device. It is an error (ignored with a warning) to try to use new = TRUE on a device that does not currently contain a high-level plot.
+
 oma
 A vector of the form c(bottom, left, top,         right) giving the size of the outer margins in lines of text.
+
 omd
 A vector of the form c(x1, x2, y1, y2) giving the region inside outer margins in NDC (= normalized device coordinates), i.e., as a fraction (in [0, 1]) of the device region.
+
 omi
 A vector of the form c(bottom, left, top,         right) giving the size of the outer margins in inches.
+
 page
 R.O.; A boolean value indicating whether the next call to plot.new is going to start a new page. This value may be FALSE if there are multiple figures on the page.
+
 pch
 Either an integer specifying a symbol or a single character to be used as the default in plotting points. See points for possible values and their interpretation. Note that only integers and single-character strings can be set as a graphics parameter (and not NA nor NULL).
 Some functions such as points accept a vector of values which are recycled.
 
 pin
 The current plot dimensions, (width, height), in inches.
+
 plt
 A vector of the form c(x1, x2, y1, y2) giving the coordinates of the plot region as fractions of the current figure region.
+
 ps
 integer; the point size of text (but not symbols). Unlike the pointsize argument of most devices, this does not change the relationship between mar and mai (nor oma and omi).
 What is meant by ‘point size’ is device-specific, but most devices mean a multiple of 1bp, that is 1/72 of an inch.
 
 pty
 A character specifying the type of plot region to be used; "s" generates a square plotting region and "m" generates the maximal plotting region.
+
 smo
 (Unimplemented) a value which indicates how smooth circles and circular arcs should be.
+
 srt
 The string rotation in degrees. See the comment about crt. Only supported by text.
+
 tck
 The length of tick marks as a fraction of the smaller of the width or height of the plotting region. If tck >= 0.5 it is interpreted as a fraction of the relevant side, so if tck = 1 grid lines are drawn. The default setting (tck = NA) is to use tcl = -0.5.
+
 tcl
 The length of tick marks as a fraction of the height of a line of text. The default value is -0.5; setting tcl = NA sets tck = -0.01 which is S' default.
+
 usr
 A vector of the form c(x1, x2, y1, y2) giving the extremes of the user coordinates of the plotting region. When a logarithmic scale is in use (i.e., par("xlog") is true, see below), then the x-limits will be 10 ^ par("usr")[1:2]. Similarly for the y-axis.
+
 xaxp
 A vector of the form c(x1, x2, n) giving the coordinates of the extreme tick marks and the number of intervals between tick-marks when par("xlog") is false. Otherwise, when log coordinates are active, the three values have a different meaning: For a small range, n is negative, and the ticks are as in the linear case, otherwise, n is in 1:3, specifying a case number, and x1 and x2 are the lowest and highest power of 10 inside the user coordinates, 10 ^ par("usr")[1:2]. (The "usr" coordinates are log10-transformed here!)
 n = 1
@@ -253,20 +297,28 @@ Style "s" (standard) finds an axis with pretty labels within which the original 
 Style "e" (extended) is like style "s", except that it is also ensures that there is room for plotting symbols within the bounding box.
 Style "d" (direct) specifies that the current axis should be used on subsequent plots.
 (Only "r" and "i" styles have been implemented in R.)
+
 xaxt
 A character which specifies the x axis type. Specifying "n" suppresses plotting of the axis. The standard value is "s": for compatibility with S values "l" and "t" are accepted but are equivalent to "s": any value other than "n" implies plotting.
+
 xlog
 A logical value (see log in plot.default). If TRUE, a logarithmic scale is in use (e.g., after plot(*, log = "x")). For a new device, it defaults to FALSE, i.e., linear scale.
+
 xpd
 A logical value or NA. If FALSE, all plotting is clipped to the plot region, if TRUE, all plotting is clipped to the figure region, and if NA, all plotting is clipped to the device region. See also clip.
+
 yaxp
 A vector of the form c(y1, y2, n) giving the coordinates of the extreme tick marks and the number of intervals between tick-marks unless for log coordinates, see xaxp above.
+
 yaxs
 The style of axis interval calculation to be used for the y-axis. See xaxs above.
+
 yaxt
 A character which specifies the y axis type. Specifying "n" suppresses plotting.
+
 ylbias
 A positive real value used in the positioning of text in the margins by axis and mtext. The default is in principle device-specific, but currently 0.2 for all of R's own devices. Set this to 0.2 for compatibility with R < 2.14.0 on x11 and windows() devices.
+
 ylog
 A logical value; see xlog above.
 Color Specification
@@ -289,16 +341,16 @@ The five standard dash-dot line types (lty = 2:6) correspond to c("44", "13", "1
 
 Note that NA is not a valid value for lty.
 
-References
+### References
 Becker, R. A., Chambers, J. M. and Wilks, A. R. (1988) The New S Language. Wadsworth & Brooks/Cole.
 
 Murrell, P. (2005) R Graphics. Chapman & Hall/CRC Press.
 
-Note
+### Note
 The effect of restoring all the (settable) graphics parameters as in the examples is hard to predict if the device has been resized. Several of them are attempting to set the same things in different ways, and those last in the alphabet will win. In particular, the settings of mai, mar, pin, plt and pty interact, as do the outer margin settings, the figure layout and figure region size.
 
-See Also
-plot.default for some high-level plotting parameters; colors; clip; options for other setup parameters; graphic devices x11, postscript and setting up device regions by layout and split.screen.
+### See Also
+`plot.default` for some high-level plotting parameters; colors; clip; options for other setup parameters; graphic devices x11, postscript and setting up device regions by layout and split.screen.
 
 ## Examples
 ```{r}
