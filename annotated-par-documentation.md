@@ -300,7 +300,8 @@ The effect of restoring all the (settable) graphics parameters as in the example
 See Also
 plot.default for some high-level plotting parameters; colors; clip; options for other setup parameters; graphic devices x11, postscript and setting up device regions by layout and split.screen.
 
-Examples
+## Examples
+```{r}
 op <- par(mfrow = c(2, 2), # 2 x 2 pictures on one plot
           pty = "s")       # square plotting region,
                            # independent of device size
@@ -363,3 +364,4 @@ showLty(c("solid", "dashed", "dotted", "dotdash", "longdash", "twodash"))
 par(new = TRUE)  # the same:
 showLty(c("solid", "44", "13", "1343", "73", "2262"), xoff = .2, col = 2)
 showLty(c("11", "22", "33", "44",   "12", "13", "14",   "21", "31"))
+```
